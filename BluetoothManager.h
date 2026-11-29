@@ -85,9 +85,6 @@ namespace BluetoothManager {
             case DeviceType::BLUETOOTH_CLASSIC:
                 return "Bluetooth Classic";
 
-            case DeviceType::WIFI:
-                return "WiFi";
-
             default:
                 return "Unknown";
         }
